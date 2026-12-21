@@ -212,7 +212,7 @@ const handleLogout = () => {
       </main>
 
       <footer className="border-t border-border/40 bg-background/80 py-4 px-6">
-        <div className="max-w-screen-2xl mx-auto flex items-center justify-center gap-3">
+        <div className="max-w-screen-2xl mx-auto flex flex-wrap items-center justify-center gap-3">
           <div className="flex items-center justify-center h-7 w-7 rounded-lg bg-primary/10 border border-primary/20 shrink-0">
             <svg viewBox="0 0 24 24" fill="none" className="h-4 w-4" aria-hidden="true">
               <path d="M12 2L2 7l10 5 10-5-10-5z" fill="currentColor" className="text-primary" opacity="0.9" />
@@ -224,6 +224,18 @@ const handleLogout = () => {
             Invented by{" "}
 <span className="font-semibold">Bhavya AI Solutions</span>
           </p>
+          <a
+            href="https://sellmicrosaas.com/listing/hireboost-ai/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center"
+          >
+            <img
+              src="https://sellmicrosaas.com/badge.svg"
+              alt="HireBoost AI is listed on Sell Micro SaaS"
+              className="h-8 w-auto"
+            />
+          </a>
         </div>
       </footer>
     </div>
